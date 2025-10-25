@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #f8bbd0;
+  --color-secondary: #e1bee7;
+  --color-accent: #ffcc80;
+  --color-background: #fff7fb;
+  --color-foreground: #1f1b23;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+body {
+  font-family: var(--font-lato), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  @apply text-neutral-700 transition-colors hover:text-accent-500;
+}
+
+.btn-primary {
+  @apply rounded-full bg-primary-500 px-6 py-3 font-semibold text-neutral-900 shadow-soft transition hover:bg-primary-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-500;
+}
+
+.card {
+  @apply rounded-3xl border border-white/40 bg-white/80 p-6 shadow-soft backdrop-blur;
+}
